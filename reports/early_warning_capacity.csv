@@ -1,0 +1,10 @@
+model,capacity,contacts_per_month,precision,recall,lift
+Rule-based score,0.05,854.8333,0.2322,0.1736,3.4746
+Rule-based score,0.1,1710.5,0.2005,0.3,3.0006
+Rule-based score,0.2,3421.6667,0.1546,0.4626,2.3134
+Logistic regression,0.05,854.8333,0.2478,0.1852,3.708
+Logistic regression,0.1,1710.5,0.2061,0.3083,3.0837
+Logistic regression,0.2,3421.6667,0.1623,0.4856,2.4285
+Gradient boosting,0.05,854.8333,0.2774,0.2074,4.1515
+Gradient boosting,0.1,1710.5,0.2227,0.3332,3.333
+Gradient boosting,0.2,3421.6667,0.169,0.5056,2.5284

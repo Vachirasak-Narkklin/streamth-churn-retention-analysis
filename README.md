@@ -14,6 +14,7 @@ python src/run_sql.py            # SQL pipeline -> data/processed/
 python src/plot_retention.py     # charts -> reports/figures/
 python src/survival.py           # Kaplan-Meier + Cox models
 python src/behaviour.py          # behavioural drivers and warning signals
+python src/early_warning.py      # rule score vs logistic regression vs gradient boosting
 pytest -q                        # data-quality, pattern-recovery and SQL checks
 ```
 
@@ -21,6 +22,7 @@ pytest -q                        # data-quality, pattern-recovery and SQL checks
 - [Cohort retention findings](docs/cohort_retention.md)
 - [Survival analysis](docs/survival_analysis.md)
 - [Behavioural drivers](docs/behavioural_drivers.md)
+- [Early warning system](docs/early_warning.md)
 - [Data dictionary](docs/data_dictionary.md)
 - [Simulation assumptions](docs/simulation_assumptions.md)
 - [Competitor pain points from Thai app reviews](docs/competitive_painpoints.md)
@@ -31,7 +33,7 @@ pytest -q                        # data-quality, pattern-recovery and SQL checks
 - [x] SQL cohort retention
 - [x] Survival analysis
 - [x] Behavioural drivers
-- [ ] Early warning system
+- [x] Early warning system
 - [ ] Intervention plan & ROI
 - [ ] Leaky-bucket sizing
 - [ ] Streamlit dashboard
