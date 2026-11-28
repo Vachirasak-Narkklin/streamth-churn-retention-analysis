@@ -1,0 +1,370 @@
+tier,channel,save_rate,net
+5%,SMS / push,0.0,-1709.67
+5%,SMS / push,0.01,781.24
+5%,SMS / push,0.02,3272.16
+5%,SMS / push,0.03,5763.07
+5%,SMS / push,0.04,8253.98
+5%,SMS / push,0.05,10744.89
+5%,SMS / push,0.06,13235.8
+5%,SMS / push,0.07,15726.71
+5%,SMS / push,0.08,18217.62
+5%,SMS / push,0.09,20708.54
+5%,SMS / push,0.1,23199.45
+5%,SMS / push,0.11,25690.36
+5%,SMS / push,0.12,28181.27
+5%,SMS / push,0.13,30672.18
+5%,SMS / push,0.14,33163.09
+5%,SMS / push,0.15,35654.0
+5%,SMS / push,0.16,38144.92
+5%,SMS / push,0.17,40635.83
+5%,SMS / push,0.18,43126.74
+5%,SMS / push,0.19,45617.65
+5%,SMS / push,0.2,48108.56
+5%,SMS / push,0.21,50599.47
+5%,SMS / push,0.22,53090.38
+5%,SMS / push,0.23,55581.3
+5%,SMS / push,0.24,58072.21
+5%,SMS / push,0.25,60563.12
+5%,SMS / push,0.26,63054.03
+5%,SMS / push,0.27,65544.94
+5%,SMS / push,0.28,68035.85
+5%,SMS / push,0.29,70526.76
+5%,SMS / push,0.3,73017.68
+5%,SMS / push,0.31,75508.59
+5%,SMS / push,0.32,77999.5
+5%,SMS / push,0.33,80490.41
+5%,SMS / push,0.34,82981.32
+5%,SMS / push,0.35,85472.23
+5%,SMS / push,0.36,87963.14
+5%,SMS / push,0.37,90454.06
+5%,SMS / push,0.38,92944.97
+5%,SMS / push,0.39,95435.88
+5%,SMS / push,0.4,97926.79
+5%,Retention call,0.0,-34193.33
+5%,Retention call,0.01,-31702.42
+5%,Retention call,0.02,-29211.51
+5%,Retention call,0.03,-26720.6
+5%,Retention call,0.04,-24229.69
+5%,Retention call,0.05,-21738.78
+5%,Retention call,0.06,-19247.86
+5%,Retention call,0.07,-16756.95
+5%,Retention call,0.08,-14266.04
+5%,Retention call,0.09,-11775.13
+5%,Retention call,0.1,-9284.22
+5%,Retention call,0.11,-6793.31
+5%,Retention call,0.12,-4302.4
+5%,Retention call,0.13,-1811.48
+5%,Retention call,0.14,679.43
+5%,Retention call,0.15,3170.34
+5%,Retention call,0.16,5661.25
+5%,Retention call,0.17,8152.16
+5%,Retention call,0.18,10643.07
+5%,Retention call,0.19,13133.98
+5%,Retention call,0.2,15624.9
+5%,Retention call,0.21,18115.81
+5%,Retention call,0.22,20606.72
+5%,Retention call,0.23,23097.63
+5%,Retention call,0.24,25588.54
+5%,Retention call,0.25,28079.45
+5%,Retention call,0.26,30570.36
+5%,Retention call,0.27,33061.28
+5%,Retention call,0.28,35552.19
+5%,Retention call,0.29,38043.1
+5%,Retention call,0.3,40534.01
+5%,Retention call,0.31,43024.92
+5%,Retention call,0.32,45515.83
+5%,Retention call,0.33,48006.74
+5%,Retention call,0.34,50497.66
+5%,Retention call,0.35,52988.57
+5%,Retention call,0.36,55479.48
+5%,Retention call,0.37,57970.39
+5%,Retention call,0.38,60461.3
+5%,Retention call,0.39,62952.21
+5%,Retention call,0.4,65443.12
+5%,50% off next month,0.0,-60117.33
+5%,50% off next month,0.01,-57851.02
+5%,50% off next month,0.02,-55584.71
+5%,50% off next month,0.03,-53318.4
+5%,50% off next month,0.04,-51052.08
+5%,50% off next month,0.05,-48785.77
+5%,50% off next month,0.06,-46519.46
+5%,50% off next month,0.07,-44253.15
+5%,50% off next month,0.08,-41986.84
+5%,50% off next month,0.09,-39720.52
+5%,50% off next month,0.1,-37454.21
+5%,50% off next month,0.11,-35187.9
+5%,50% off next month,0.12,-32921.59
+5%,50% off next month,0.13,-30655.27
+5%,50% off next month,0.14,-28388.96
+5%,50% off next month,0.15,-26122.65
+5%,50% off next month,0.16,-23856.34
+5%,50% off next month,0.17,-21590.02
+5%,50% off next month,0.18,-19323.71
+5%,50% off next month,0.19,-17057.4
+5%,50% off next month,0.2,-14791.09
+5%,50% off next month,0.21,-12524.78
+5%,50% off next month,0.22,-10258.46
+5%,50% off next month,0.23,-7992.15
+5%,50% off next month,0.24,-5725.84
+5%,50% off next month,0.25,-3459.53
+5%,50% off next month,0.26,-1193.21
+5%,50% off next month,0.27,1073.1
+5%,50% off next month,0.28,3339.41
+5%,50% off next month,0.29,5605.72
+5%,50% off next month,0.3,7872.03
+5%,50% off next month,0.31,10138.35
+5%,50% off next month,0.32,12404.66
+5%,50% off next month,0.33,14670.97
+5%,50% off next month,0.34,16937.28
+5%,50% off next month,0.35,19203.6
+5%,50% off next month,0.36,21469.91
+5%,50% off next month,0.37,23736.22
+5%,50% off next month,0.38,26002.53
+5%,50% off next month,0.39,28268.84
+5%,50% off next month,0.4,30535.16
+10%,SMS / push,0.0,-3421.0
+10%,SMS / push,0.01,461.52
+10%,SMS / push,0.02,4344.05
+10%,SMS / push,0.03,8226.57
+10%,SMS / push,0.04,12109.1
+10%,SMS / push,0.05,15991.62
+10%,SMS / push,0.06,19874.14
+10%,SMS / push,0.07,23756.67
+10%,SMS / push,0.08,27639.19
+10%,SMS / push,0.09,31521.72
+10%,SMS / push,0.1,35404.24
+10%,SMS / push,0.11,39286.76
+10%,SMS / push,0.12,43169.29
+10%,SMS / push,0.13,47051.81
+10%,SMS / push,0.14,50934.34
+10%,SMS / push,0.15,54816.86
+10%,SMS / push,0.16,58699.39
+10%,SMS / push,0.17,62581.91
+10%,SMS / push,0.18,66464.43
+10%,SMS / push,0.19,70346.96
+10%,SMS / push,0.2,74229.48
+10%,SMS / push,0.21,78112.01
+10%,SMS / push,0.22,81994.53
+10%,SMS / push,0.23,85877.05
+10%,SMS / push,0.24,89759.58
+10%,SMS / push,0.25,93642.1
+10%,SMS / push,0.26,97524.63
+10%,SMS / push,0.27,101407.15
+10%,SMS / push,0.28,105289.67
+10%,SMS / push,0.29,109172.2
+10%,SMS / push,0.3,113054.72
+10%,SMS / push,0.31,116937.25
+10%,SMS / push,0.32,120819.77
+10%,SMS / push,0.33,124702.29
+10%,SMS / push,0.34,128584.82
+10%,SMS / push,0.35,132467.34
+10%,SMS / push,0.36,136349.87
+10%,SMS / push,0.37,140232.39
+10%,SMS / push,0.38,144114.92
+10%,SMS / push,0.39,147997.44
+10%,SMS / push,0.4,151879.96
+10%,Retention call,0.0,-68420.0
+10%,Retention call,0.01,-64537.48
+10%,Retention call,0.02,-60654.95
+10%,Retention call,0.03,-56772.43
+10%,Retention call,0.04,-52889.9
+10%,Retention call,0.05,-49007.38
+10%,Retention call,0.06,-45124.86
+10%,Retention call,0.07,-41242.33
+10%,Retention call,0.08,-37359.81
+10%,Retention call,0.09,-33477.28
+10%,Retention call,0.1,-29594.76
+10%,Retention call,0.11,-25712.24
+10%,Retention call,0.12,-21829.71
+10%,Retention call,0.13,-17947.19
+10%,Retention call,0.14,-14064.66
+10%,Retention call,0.15,-10182.14
+10%,Retention call,0.16,-6299.61
+10%,Retention call,0.17,-2417.09
+10%,Retention call,0.18,1465.43
+10%,Retention call,0.19,5347.96
+10%,Retention call,0.2,9230.48
+10%,Retention call,0.21,13113.01
+10%,Retention call,0.22,16995.53
+10%,Retention call,0.23,20878.05
+10%,Retention call,0.24,24760.58
+10%,Retention call,0.25,28643.1
+10%,Retention call,0.26,32525.63
+10%,Retention call,0.27,36408.15
+10%,Retention call,0.28,40290.67
+10%,Retention call,0.29,44173.2
+10%,Retention call,0.3,48055.72
+10%,Retention call,0.31,51938.25
+10%,Retention call,0.32,55820.77
+10%,Retention call,0.33,59703.29
+10%,Retention call,0.34,63585.82
+10%,Retention call,0.35,67468.34
+10%,Retention call,0.36,71350.87
+10%,Retention call,0.37,75233.39
+10%,Retention call,0.38,79115.92
+10%,Retention call,0.39,82998.44
+10%,Retention call,0.4,86880.96
+10%,50% off next month,0.0,-127803.17
+10%,50% off next month,0.01,-124273.99
+10%,50% off next month,0.02,-120744.8
+10%,50% off next month,0.03,-117215.62
+10%,50% off next month,0.04,-113686.44
+10%,50% off next month,0.05,-110157.26
+10%,50% off next month,0.06,-106628.08
+10%,50% off next month,0.07,-103098.9
+10%,50% off next month,0.08,-99569.71
+10%,50% off next month,0.09,-96040.53
+10%,50% off next month,0.1,-92511.35
+10%,50% off next month,0.11,-88982.17
+10%,50% off next month,0.12,-85452.99
+10%,50% off next month,0.13,-81923.81
+10%,50% off next month,0.14,-78394.62
+10%,50% off next month,0.15,-74865.44
+10%,50% off next month,0.16,-71336.26
+10%,50% off next month,0.17,-67807.08
+10%,50% off next month,0.18,-64277.9
+10%,50% off next month,0.19,-60748.72
+10%,50% off next month,0.2,-57219.54
+10%,50% off next month,0.21,-53690.35
+10%,50% off next month,0.22,-50161.17
+10%,50% off next month,0.23,-46631.99
+10%,50% off next month,0.24,-43102.81
+10%,50% off next month,0.25,-39573.63
+10%,50% off next month,0.26,-36044.45
+10%,50% off next month,0.27,-32515.26
+10%,50% off next month,0.28,-28986.08
+10%,50% off next month,0.29,-25456.9
+10%,50% off next month,0.3,-21927.72
+10%,50% off next month,0.31,-18398.54
+10%,50% off next month,0.32,-14869.36
+10%,50% off next month,0.33,-11340.17
+10%,50% off next month,0.34,-7810.99
+10%,50% off next month,0.35,-4281.81
+10%,50% off next month,0.36,-752.63
+10%,50% off next month,0.37,2776.55
+10%,50% off next month,0.38,6305.73
+10%,50% off next month,0.39,9834.91
+10%,50% off next month,0.4,13364.1
+20%,SMS / push,0.0,-6843.33
+20%,SMS / push,0.01,-954.75
+20%,SMS / push,0.02,4933.83
+20%,SMS / push,0.03,10822.41
+20%,SMS / push,0.04,16711.0
+20%,SMS / push,0.05,22599.58
+20%,SMS / push,0.06,28488.16
+20%,SMS / push,0.07,34376.74
+20%,SMS / push,0.08,40265.33
+20%,SMS / push,0.09,46153.91
+20%,SMS / push,0.1,52042.49
+20%,SMS / push,0.11,57931.08
+20%,SMS / push,0.12,63819.66
+20%,SMS / push,0.13,69708.24
+20%,SMS / push,0.14,75596.82
+20%,SMS / push,0.15,81485.41
+20%,SMS / push,0.16,87373.99
+20%,SMS / push,0.17,93262.57
+20%,SMS / push,0.18,99151.15
+20%,SMS / push,0.19,105039.74
+20%,SMS / push,0.2,110928.32
+20%,SMS / push,0.21,116816.9
+20%,SMS / push,0.22,122705.48
+20%,SMS / push,0.23,128594.07
+20%,SMS / push,0.24,134482.65
+20%,SMS / push,0.25,140371.23
+20%,SMS / push,0.26,146259.81
+20%,SMS / push,0.27,152148.4
+20%,SMS / push,0.28,158036.98
+20%,SMS / push,0.29,163925.56
+20%,SMS / push,0.3,169814.14
+20%,SMS / push,0.31,175702.73
+20%,SMS / push,0.32,181591.31
+20%,SMS / push,0.33,187479.89
+20%,SMS / push,0.34,193368.48
+20%,SMS / push,0.35,199257.06
+20%,SMS / push,0.36,205145.64
+20%,SMS / push,0.37,211034.22
+20%,SMS / push,0.38,216922.81
+20%,SMS / push,0.39,222811.39
+20%,SMS / push,0.4,228699.97
+20%,Retention call,0.0,-136866.67
+20%,Retention call,0.01,-130978.08
+20%,Retention call,0.02,-125089.5
+20%,Retention call,0.03,-119200.92
+20%,Retention call,0.04,-113312.34
+20%,Retention call,0.05,-107423.75
+20%,Retention call,0.06,-101535.17
+20%,Retention call,0.07,-95646.59
+20%,Retention call,0.08,-89758.01
+20%,Retention call,0.09,-83869.42
+20%,Retention call,0.1,-77980.84
+20%,Retention call,0.11,-72092.26
+20%,Retention call,0.12,-66203.68
+20%,Retention call,0.13,-60315.09
+20%,Retention call,0.14,-54426.51
+20%,Retention call,0.15,-48537.93
+20%,Retention call,0.16,-42649.35
+20%,Retention call,0.17,-36760.76
+20%,Retention call,0.18,-30872.18
+20%,Retention call,0.19,-24983.6
+20%,Retention call,0.2,-19095.01
+20%,Retention call,0.21,-13206.43
+20%,Retention call,0.22,-7317.85
+20%,Retention call,0.23,-1429.27
+20%,Retention call,0.24,4459.32
+20%,Retention call,0.25,10347.9
+20%,Retention call,0.26,16236.48
+20%,Retention call,0.27,22125.06
+20%,Retention call,0.28,28013.65
+20%,Retention call,0.29,33902.23
+20%,Retention call,0.3,39790.81
+20%,Retention call,0.31,45679.39
+20%,Retention call,0.32,51567.98
+20%,Retention call,0.33,57456.56
+20%,Retention call,0.34,63345.14
+20%,Retention call,0.35,69233.72
+20%,Retention call,0.36,75122.31
+20%,Retention call,0.37,81010.89
+20%,Retention call,0.38,86899.47
+20%,Retention call,0.39,92788.05
+20%,Retention call,0.4,98676.64
+20%,50% off next month,0.0,-278559.83
+20%,50% off next month,0.01,-273216.39
+20%,50% off next month,0.02,-267872.95
+20%,50% off next month,0.03,-262529.52
+20%,50% off next month,0.04,-257186.08
+20%,50% off next month,0.05,-251842.64
+20%,50% off next month,0.06,-246499.2
+20%,50% off next month,0.07,-241155.76
+20%,50% off next month,0.08,-235812.32
+20%,50% off next month,0.09,-230468.88
+20%,50% off next month,0.1,-225125.44
+20%,50% off next month,0.11,-219782.0
+20%,50% off next month,0.12,-214438.56
+20%,50% off next month,0.13,-209095.12
+20%,50% off next month,0.14,-203751.68
+20%,50% off next month,0.15,-198408.24
+20%,50% off next month,0.16,-193064.81
+20%,50% off next month,0.17,-187721.37
+20%,50% off next month,0.18,-182377.93
+20%,50% off next month,0.19,-177034.49
+20%,50% off next month,0.2,-171691.05
+20%,50% off next month,0.21,-166347.61
+20%,50% off next month,0.22,-161004.17
+20%,50% off next month,0.23,-155660.73
+20%,50% off next month,0.24,-150317.29
+20%,50% off next month,0.25,-144973.85
+20%,50% off next month,0.26,-139630.41
+20%,50% off next month,0.27,-134286.97
+20%,50% off next month,0.28,-128943.53
+20%,50% off next month,0.29,-123600.09
+20%,50% off next month,0.3,-118256.66
+20%,50% off next month,0.31,-112913.22
+20%,50% off next month,0.32,-107569.78
+20%,50% off next month,0.33,-102226.34
+20%,50% off next month,0.34,-96882.9
+20%,50% off next month,0.35,-91539.46
+20%,50% off next month,0.36,-86196.02
+20%,50% off next month,0.37,-80852.58
+20%,50% off next month,0.38,-75509.14
+20%,50% off next month,0.39,-70165.7
+20%,50% off next month,0.4,-64822.26

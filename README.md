@@ -15,6 +15,7 @@ python src/plot_retention.py     # charts -> reports/figures/
 python src/survival.py           # Kaplan-Meier + Cox models
 python src/behaviour.py          # behavioural drivers and warning signals
 python src/early_warning.py      # rule score vs logistic regression vs gradient boosting
+python src/intervention.py       # ROI by action and tier, budget plan, A/B test sizing
 pytest -q                        # data-quality, pattern-recovery and SQL checks
 ```
 
@@ -23,6 +24,7 @@ pytest -q                        # data-quality, pattern-recovery and SQL checks
 - [Survival analysis](docs/survival_analysis.md)
 - [Behavioural drivers](docs/behavioural_drivers.md)
 - [Early warning system](docs/early_warning.md)
+- [Intervention plan & ROI](docs/intervention_plan.md)
 - [Data dictionary](docs/data_dictionary.md)
 - [Simulation assumptions](docs/simulation_assumptions.md)
 - [Competitor pain points from Thai app reviews](docs/competitive_painpoints.md)
@@ -34,7 +36,7 @@ pytest -q                        # data-quality, pattern-recovery and SQL checks
 - [x] Survival analysis
 - [x] Behavioural drivers
 - [x] Early warning system
-- [ ] Intervention plan & ROI
+- [x] Intervention plan & ROI
 - [ ] Leaky-bucket sizing
 - [ ] Streamlit dashboard
 - [ ] Executive summary

@@ -1,0 +1,7 @@
+arm,save_rate_to_detect,control_churn,treated_churn,n_per_arm,months_with_4_equal_arms,months_with_3_equal_arms
+SMS / push,0.05,0.2211,0.21,21721,50.7945,38.0959
+SMS / push,0.0088,0.2211,0.2191,710091,1660.546,1245.4095
+Retention call,0.15,0.2211,0.1879,2321,5.4277,4.0707
+Retention call,0.1762,0.2211,0.1821,1664,3.8913,2.9184
+50% off next month,0.25,0.2211,0.1658,801,1.8731,1.4049
+50% off next month,0.3621,0.2211,0.141,362,0.8465,0.6349

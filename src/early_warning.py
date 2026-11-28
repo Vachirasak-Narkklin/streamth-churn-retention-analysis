@@ -67,6 +67,8 @@ SELECT r.*, a.activated
 FROM renewal_snapshots r
 JOIN activation a USING (user_id)
 WHERE NOT r.ended_involuntary
+ORDER BY r.sub_id, r.k            -- fixed row order: DuckDB runs in parallel, so results are
+                                  -- otherwise unordered and seeded steps would not repeat
 """
 
 NUMERIC = ["k", "sessions_14d", "sessions_prev_14d", "sessions_30d", "minutes_14d",
@@ -79,7 +81,7 @@ CATEGORICAL = ["plan_id", "acquisition_channel", "age_band"]
 # ----------------------------------------------------------------- data
 def load() -> pd.DataFrame:
     con = duckdb.connect(str(DB), read_only=True)
-    df = con.execute(QUERY).df()
+    df = con.execute(QUERY).df().reset_index(drop=True)
     con.close()
     df["renewal_day"] = pd.to_datetime(df.renewal_day)
     df["snapshot_day"] = pd.to_datetime(df.snapshot_day)
@@ -376,6 +378,13 @@ def main():
     imp.sort_values(ascending=False).round(4).rename("mean_abs_shap").to_csv(REP / "early_warning_shap.csv")
     plot_gains(curves, cap)
     plot_shap(imp)
+    # test-period scores, used by the intervention plan
+    test.assign(p_churn=s_gb, rule_score=np.floor(s_rule))[
+        ["sub_id", "user_id", "k", "month", "renewal_day", "plan_id", "promo_first_sub",
+         "is_first_sub", "activated", "age_band", "days_since_last_view", "usage_ratio_14d",
+         "unresolved_total", "unresolved_60d", "binge_early", "sessions_30d", "y",
+         "p_churn", "rule_score"]
+    ].to_csv(ROOT / "data" / "processed" / "test_scores.csv", index=False)
 
     pd.set_option("display.width", 170)
     print("Splits:\n", split_summary.round(4).to_string())

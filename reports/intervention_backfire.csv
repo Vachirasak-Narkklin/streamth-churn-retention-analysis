@@ -1,0 +1,13 @@
+backfire_rate,channel,net,backfire_loss
+0.0,SMS / push,15992.0,0.0
+0.0,Retention call,-10182.0,0.0
+0.0,50% off next month,-39574.0,0.0
+0.005,SMS / push,5999.0,9993.0
+0.005,Retention call,-20175.0,9993.0
+0.005,50% off next month,-49566.0,9993.0
+0.01,SMS / push,-3994.0,19986.0
+0.01,Retention call,-30168.0,19986.0
+0.01,50% off next month,-59559.0,19986.0
+0.02,SMS / push,-23980.0,39971.0
+0.02,Retention call,-50153.0,39971.0
+0.02,50% off next month,-79545.0,39971.0

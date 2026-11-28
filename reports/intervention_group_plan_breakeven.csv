@@ -1,0 +1,4 @@
+solo_plan,solo_price,seat_price,change_per_switcher,new_paid_seats_to_offset_one_switcher
+Basic with ads,99,115.0,16.0,0.0
+Standard,219,115.0,-104.0,0.904
+Premium,349,115.0,-234.0,2.035

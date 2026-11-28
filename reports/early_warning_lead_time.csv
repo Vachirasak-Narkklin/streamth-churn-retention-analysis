@@ -1,10 +1,10 @@
 model,capacity,churners_with_request_date,median_days_before_cancel_request,share_7_days_or_more
-Rule-based score,0.05,800,10.0,0.668
-Rule-based score,0.1,1346,10.0,0.685
-Rule-based score,0.2,2075,10.0,0.688
+Rule-based score,0.05,799,10.0,0.666
+Rule-based score,0.1,1342,10.0,0.681
+Rule-based score,0.2,2087,10.0,0.686
 Logistic regression,0.05,833,10.0,0.657
 Logistic regression,0.1,1396,10.0,0.676
 Logistic regression,0.2,2176,10.0,0.688
-Gradient boosting,0.05,938,10.0,0.662
-Gradient boosting,0.1,1502,10.0,0.689
-Gradient boosting,0.2,2273,10.0,0.694
+Gradient boosting,0.05,955,10.0,0.664
+Gradient boosting,0.1,1495,10.0,0.684
+Gradient boosting,0.2,2285,10.0,0.691
