@@ -1,0 +1,19 @@
+dimension,segment,churned_subs,churned_mrr,share_of_churned_mrr
+Type,Payment failure,3286,612649.0,0.1919
+Type,Voluntary,13169,2580495.5,0.8081
+Tenure at churn,Month 13+,2801,558574.5,0.1749
+Tenure at churn,Months 1–3,8349,1604541.0,0.5025
+Tenure at churn,Months 4–6,2617,513283.0,0.1607
+Tenure at churn,Months 7–12,2688,516746.0,0.1618
+Plan,Annual,597,108952.5,0.0341
+Plan,Basic with ads,6564,649836.0,0.2035
+Plan,Premium,3069,1071081.0,0.3354
+Plan,Standard,6225,1363275.0,0.4269
+Signup,Full-price signup,10638,2048696.0,0.6416
+Signup,Promo signup,4574,912751.5,0.2858
+Signup,Win-back,1243,231697.0,0.0726
+Channel,organic,4885,979275.5,0.3067
+Channel,referral,1890,383619.5,0.1201
+Channel,search,2467,489408.0,0.1533
+Channel,social_ads,4334,868860.5,0.2721
+Channel,telco_bundle,2879,471981.0,0.1478

@@ -20,7 +20,8 @@ SQL = ROOT / "sql"
 RAW_TABLES = ["users", "plans", "subscriptions", "payments", "viewing_sessions",
               "titles", "support_tickets", "exit_survey"]
 EXPORT = ["cohort_base", "retention_matrix", "retention_drop", "retention_curve",
-          "segment_retention", "subscription_activity", "renewal_snapshots"]
+          "segment_retention", "subscription_activity", "renewal_snapshots",
+          "mrr_bridge", "churn_last_12m"]
 
 
 def connect() -> duckdb.DuckDBPyConnection:

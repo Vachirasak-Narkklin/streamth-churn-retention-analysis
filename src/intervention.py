@@ -180,8 +180,10 @@ def budget_plan(d: pd.DataFrame, budgets=(10_000, 30_000, 60_000, 100_000),
         spend = sum(cost[ch][g.index].sum() for ch, g in sub.groupby("channel")) / months
         exp_net = sum(ev[ch][g.index].sum() for ch, g in sub.groupby("channel")) / months
         mix = sub.channel.value_counts() / months
+        keep = sub.y * sub.channel.map(lambda ch: CHANNELS[ch]["save"])   # realised saves
         rows.append({"backfire_rate": backfire, "budget_thb": B, "contacts": len(sub) / months,
                      "spend": spend, "expected_net": exp_net, "realised_net": realised,
+                     "saves": keep.sum() / months, "saved_mrr": (keep * sub.price).sum() / months,
                      **{f"n_{k}": mix.get(k, 0) for k in CHANNELS}})
     return pd.DataFrame(rows)
 
@@ -364,7 +366,7 @@ def main():
     bands.round(4).to_csv(REP / "intervention_roi_by_band.csv", index=False)
     sens.round(2).to_csv(REP / "intervention_sensitivity.csv", index=False)
     back.round({"net": 0, "backfire_loss": 0}).to_csv(REP / "intervention_backfire.csv", index=False)
-    budget.round({"spend": 0, "expected_net": 0, "realised_net": 0, "contacts": 0,
+    budget.round({"spend": 0, "expected_net": 0, "realised_net": 0, "contacts": 0, "saves": 1, "saved_mrr": 0,
                   **{f"n_{k}": 0 for k in CHANNELS}}).to_csv(
         REP / "intervention_budget.csv", index=False)
     seg.round(4).to_csv(REP / "intervention_uplift_proxies.csv", index=False)
