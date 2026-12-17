@@ -5,6 +5,6 @@ Rule-based score,0.2,3421.6667,0.1547,0.4628,2.3141
 Logistic regression,0.05,854.8333,0.2478,0.1852,3.708
 Logistic regression,0.1,1710.5,0.2061,0.3083,3.0837
 Logistic regression,0.2,3421.6667,0.1623,0.4856,2.4285
-Gradient boosting,0.05,854.8333,0.28,0.2093,4.1894
-Gradient boosting,0.1,1710.5,0.2214,0.3311,3.3126
-Gradient boosting,0.2,3421.6667,0.1701,0.5091,2.5459
+Gradient boosting,0.05,854.8333,0.281,0.21,4.204
+Gradient boosting,0.1,1710.5,0.2211,0.3307,3.3082
+Gradient boosting,0.2,3421.6667,0.1699,0.5084,2.5423
