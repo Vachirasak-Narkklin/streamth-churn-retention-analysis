@@ -86,16 +86,22 @@ def load() -> pd.DataFrame:
 
 
 # ------------------------------------------------------------- ROI per group
-def net_value(g: pd.DataFrame, ch: str, save: float, backfire: float = 0.0) -> dict:
-    """Monthly figures for contacting everyone in g with one action (realised outcomes)."""
+def net_value(g: pd.DataFrame, ch: str, save: float, backfire: float = 0.0,
+              unit_cost: float | None = None, discount: float | None = None) -> dict:
+    """Monthly figures for contacting everyone in g with one action (realised outcomes).
+
+    unit_cost / discount override the CHANNELS defaults (used by the dashboard simulator).
+    """
     c = CHANNELS[ch]
+    unit_cost = c["cost"] if unit_cost is None else unit_cost
+    discount = c.get("discount", 0.0) if discount is None else discount
     months = g.month.nunique()
     churn, stay = g[g.y == 1], g[g.y == 0]
     saves = save * len(churn)
     gained = save * churn.value_saved.sum()
-    cost = c["cost"] * len(g)
-    if "discount" in c:          # everyone who pays next month gets the discount
-        cost += c["discount"] * (stay.price.sum() + save * churn.price.sum())
+    cost = unit_cost * len(g)
+    if discount:                 # everyone who pays next month gets the discount
+        cost += discount * (stay.price.sum() + save * churn.price.sum())
     lost = backfire * stay.value_avg.sum()          # contact reminds them to cancel
     return {"contacts": len(g) / months, "churners": len(churn) / months, "saves": saves / months,
             "value_kept": gained / months, "cost": cost / months, "backfire_loss": lost / months,

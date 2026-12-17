@@ -31,11 +31,13 @@ A standard Cox model assumes each factor changes risk by the same multiple at ev
 
 | Factor | Single hazard ratio | Assumption holds? |
 |---|---|---|
-| Promo signup | 1.29× | **No** (χ² = 95.4, p < 0.0001) |
-| Basic plan | 1.22× | Yes (p = 0.23) |
-| Activated | 0.58× | Mild violation (p = 0.0004) |
+| Promo signup | 1.29× | **No** (χ² = 97.9, p < 0.0001) |
+| Basic plan | 1.22× | Yes (p = 0.33) |
+| Activated | 0.58× | No (χ² = 57.3, p < 0.0001) |
 
 So the promo effect was split into months 1–3 and month 4+, and support tickets were added as **time-varying** factors measured at each renewal decision.
+
+Activation also fails the test, but in a direction that does not change the story: its protection is strongest in the first six months (monthly churn rate about 0.55× that of non-activated users) and weaker after month 6 (about 0.77×). The single hazard ratio below should be read as a lifetime average.
 
 ## 3. Time-varying Cox model: what drives churn
 ![Hazard ratios](../reports/figures/cox_hazard_ratios.png)

@@ -355,7 +355,6 @@ def to_date(day):
 
 def build_tables(users, titles, sink, rel_day, pop_p):
     uid_str = users.user_id.to_numpy()
-    plan_ids = PLANS.plan_id.to_numpy()
 
     subs = pd.DataFrame(sink.subs, columns=["sub_id", "uid", "plan_id", "s", "e", "status", "cancel_type"])
     subs = pd.DataFrame({

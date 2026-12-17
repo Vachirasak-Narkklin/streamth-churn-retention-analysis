@@ -28,7 +28,7 @@ import matplotlib.ticker
 import numpy as np
 import pandas as pd
 from lifelines import CoxPHFitter, CoxTimeVaryingFitter, KaplanMeierFitter
-from lifelines.statistics import logrank_test, multivariate_logrank_test, proportional_hazard_test
+from lifelines.statistics import multivariate_logrank_test, proportional_hazard_test
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
@@ -253,8 +253,10 @@ def plot_forest(cox: pd.DataFrame):
 def main():
     FIG.mkdir(parents=True, exist_ok=True)
     con = duckdb.connect(str(DB), read_only=True)
-    df = con.execute(FIRST_SUBS).df()
-    long = con.execute(PERIODS).df()
+    # DuckDB does not guarantee row order; the rank-based PH test breaks ties by row
+    # position, so sort explicitly to keep results identical across runs and machines
+    df = con.execute(FIRST_SUBS).df().sort_values("sub_id", ignore_index=True)
+    long = con.execute(PERIODS).df().sort_values(["id", "start_m"], ignore_index=True)
     con.close()
 
     km, lr = km_tables(df)

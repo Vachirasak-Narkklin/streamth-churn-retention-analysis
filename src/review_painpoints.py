@@ -11,7 +11,6 @@ Output: data/processed/review_tags.csv (git-ignored)
 """
 from __future__ import annotations
 
-import re
 import warnings
 
 warnings.filterwarnings("ignore", message="This pattern is interpreted")
